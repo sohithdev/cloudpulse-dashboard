@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="820" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1400" height="96" fill="#1B4332"/>
+  <text x="48" y="46" font-size="26" font-weight="700" fill="#FFFFFF">CloudPulse — User Journey Map</text>
+  <text x="48" y="74" font-size="14" fill="#D1FAE5">End-to-End Frontend Monitoring Workflow  |  Koduru Sohith Sai (22515000068)  |  GLA University, Greater Noida</text>
+
+  <!-- Left Lane Labels (x=24..184) -->
+  <g font-size="13" font-weight="700" fill="#1E293B">
+    <rect x="24" y="120" width="160" height="64" rx="8" fill="#E2E8F0"/>
+    <text x="104" y="157" text-anchor="middle">STAGE</text>
+
+    <rect x="24" y="200" width="160" height="120" rx="8" fill="#E2E8F0"/>
+    <text x="104" y="265" text-anchor="middle">USER ACTIONS</text>
+
+    <rect x="24" y="336" width="160" height="120" rx="8" fill="#E2E8F0"/>
+    <text x="104" y="401" text-anchor="middle">UI TOUCHPOINTS</text>
+
+    <rect x="24" y="472" width="160" height="130" rx="8" fill="#E2E8F0"/>
+    <text x="104" y="542" text-anchor="middle">SYSTEM RESPONSE</text>
+
+    <rect x="24" y="618" width="160" height="140" rx="8" fill="#E2E8F0"/>
+    <text x="104" y="693" text-anchor="middle">OUTCOME / VALUE</text>
+  </g>
+
+  <!-- Column X positions: 204, 442, 680, 918, 1156 (width = 216, gap = 22) -->
+
+  <!-- STAGE 1: SIGN IN -->
+  <g>
+    <rect x="204" y="120" width="216" height="64" rx="8" fill="#2563EB"/>
+    <text x="312" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1. Authentication</text>
+    <text x="312" y="168" text-anchor="middle" font-size="12" fill="#DBEAFE">Sign In &amp; Session</text>
+
+    <rect x="204" y="200" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="220" y="230" font-size="13" font-weight="600" fill="#0F172A">• Open index.html</text>
+    <text x="220" y="256" font-size="13" fill="#334155">• Click "Fill Demo" or</text>
+    <text x="220" y="276" font-size="13" fill="#334155">  enter credentials</text>
+    <text x="220" y="302" font-size="13" fill="#334155">• Click "Sign In"</text>
+
+    <rect x="204" y="336" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="220" y="366" font-size="13" fill="#334155">• Login Screen Card</text>
+    <text x="220" y="392" font-size="13" fill="#334155">• Email &amp; Password Inputs</text>
+    <text x="220" y="418" font-size="13" fill="#334155">• "Fill Demo" Helper</text>
+    <text x="220" y="444" font-size="13" fill="#334155">• Error Banner (if invalid)</text>
+
+    <rect x="204" y="472" width="216" height="130" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="220" y="502" font-size="13" fill="#1E3A8A">• Validates demo login</text>
+    <text x="220" y="528" font-size="13" fill="#1E3A8A">• Saves cp_logged_in in</text>
+    <text x="220" y="548" font-size="13" fill="#1E3A8A">  sessionStorage</text>
+    <text x="220" y="574" font-size="13" fill="#1E3A8A">• Reveals App Shell</text>
+
+    <rect x="204" y="618" width="216" height="140" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="312" y="654" text-anchor="middle" font-size="22">🔐</text>
+    <text x="312" y="684" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">Fast Zero-Setup Access</text>
+    <text x="312" y="710" text-anchor="middle" font-size="12" fill="#15803D">User enters dashboard</text>
+    <text x="312" y="730" text-anchor="middle" font-size="12" fill="#15803D">in under 2 seconds</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="422" y1="152" x2="438" y2="152" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- STAGE 2: OVERVIEW & TELEMETRY -->
+  <g>
+    <rect x="442" y="120" width="216" height="64" rx="8" fill="#2563EB"/>
+    <text x="550" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2. Live Overview</text>
+    <text x="550" y="168" text-anchor="middle" font-size="12" fill="#DBEAFE">Real-Time Telemetry</text>
+
+    <rect x="442" y="200" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="458" y="230" font-size="13" font-weight="600" fill="#0F172A">• Inspect Hero Load Bar</text>
+    <text x="458" y="256" font-size="13" fill="#334155">• Watch CPU, Memory,</text>
+    <text x="458" y="276" font-size="13" fill="#334155">  Disk, Net cards</text>
+    <text x="458" y="302" font-size="13" fill="#334155">• Check Cluster Health</text>
+
+    <rect x="442" y="336" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="458" y="366" font-size="13" fill="#334155">• Aggregate Load Card</text>
+    <text x="458" y="392" font-size="13" fill="#334155">• 4 Core Metric Cards</text>
+    <text x="458" y="418" font-size="13" fill="#334155">• Sidebar Health Box</text>
+    <text x="458" y="444" font-size="13" fill="#334155">• Topbar Live Clock</text>
+
+    <rect x="442" y="472" width="216" height="130" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="458" y="502" font-size="13" fill="#1E3A8A">• setInterval(tick, 2000)</text>
+    <text x="458" y="528" font-size="13" fill="#1E3A8A">• Updates metrics &amp; bars</text>
+    <text x="458" y="554" font-size="13" fill="#1E3A8A">• Computes status pills</text>
+    <text x="458" y="580" font-size="13" fill="#1E3A8A">  (Healthy/Warn/Crit)</text>
+
+    <rect x="442" y="618" width="216" height="140" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="550" y="654" text-anchor="middle" font-size="22">📊</text>
+    <text x="550" y="684" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">Instant Visibility</text>
+    <text x="550" y="710" text-anchor="middle" font-size="12" fill="#15803D">Clear color-coded health</text>
+    <text x="550" y="730" text-anchor="middle" font-size="12" fill="#15803D">status at a glance</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="660" y1="152" x2="676" y2="152" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- STAGE 3: FILTER & SEARCH -->
+  <g>
+    <rect x="680" y="120" width="216" height="64" rx="8" fill="#2563EB"/>
+    <text x="788" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3. Filter &amp; Search</text>
+    <text x="788" y="168" text-anchor="middle" font-size="12" fill="#DBEAFE">Isolate Target Nodes</text>
+
+    <rect x="680" y="200" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="696" y="230" font-size="13" font-weight="600" fill="#0F172A">• Type in Search Bar</text>
+    <text x="696" y="256" font-size="13" fill="#334155">• Select Cluster dropdown</text>
+    <text x="696" y="282" font-size="13" fill="#334155">• Switch to Servers Tab</text>
+    <text x="696" y="308" font-size="13" fill="#334155">• Filter by Health Status</text>
+
+    <rect x="680" y="336" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="696" y="366" font-size="13" fill="#334155">• Topbar Search Input</text>
+    <text x="696" y="392" font-size="13" fill="#334155">• Cluster Select Dropdown</text>
+    <text x="696" y="418" font-size="13" fill="#334155">• Monitored Servers Table</text>
+    <text x="696" y="444" font-size="13" fill="#334155">• Status Filter Buttons</text>
+
+    <rect x="680" y="472" width="216" height="130" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="696" y="502" font-size="13" fill="#1E3A8A">• Filters servers array</text>
+    <text x="696" y="528" font-size="13" fill="#1E3A8A">  by cluster, status &amp; text</text>
+    <text x="696" y="554" font-size="13" fill="#1E3A8A">• Re-renders table rows</text>
+    <text x="696" y="580" font-size="13" fill="#1E3A8A">  and log lines instantly</text>
+
+    <rect x="680" y="618" width="216" height="140" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="788" y="654" text-anchor="middle" font-size="22">🔍</text>
+    <text x="788" y="684" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">Focused Triage</text>
+    <text x="788" y="710" text-anchor="middle" font-size="12" fill="#15803D">Quickly locate slow or</text>
+    <text x="788" y="730" text-anchor="middle" font-size="12" fill="#15803D">overloaded nodes</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="898" y1="152" x2="914" y2="152" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- STAGE 4: INCIDENT & ALERTS -->
+  <g>
+    <rect x="918" y="120" width="216" height="64" rx="8" fill="#D97706"/>
+    <text x="1026" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4. Incident &amp; Alerts</text>
+    <text x="1026" y="168" text-anchor="middle" font-size="12" fill="#FEF3C7">Spike &amp; Log Tracking</text>
+
+    <rect x="918" y="200" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="934" y="230" font-size="13" font-weight="600" fill="#0F172A">• Click "Simulate Spike"</text>
+    <text x="934" y="256" font-size="13" fill="#334155">• Open Alerts Tab</text>
+    <text x="934" y="282" font-size="13" fill="#334155">• Inspect System Logs</text>
+    <text x="934" y="308" font-size="13" fill="#334155">• Pause / Clear Logs</text>
+
+    <rect x="918" y="336" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="934" y="366" font-size="13" fill="#334155">• Simulate Spike Button</text>
+    <text x="934" y="392" font-size="13" fill="#334155">• Sidebar Alert Badge</text>
+    <text x="934" y="418" font-size="13" fill="#334155">• Recent Alerts List</text>
+    <text x="934" y="444" font-size="13" fill="#334155">• Dark Log Console</text>
+
+    <rect x="918" y="472" width="216" height="130" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="934" y="502" font-size="13" fill="#92400E">• Sets target load = 92%</text>
+    <text x="934" y="528" font-size="13" fill="#92400E">• Calls addAlert() &amp; bumps</text>
+    <text x="934" y="548" font-size="13" fill="#92400E">  sidebar badge count</text>
+    <text x="934" y="574" font-size="13" fill="#92400E">• Prepends timestamped log</text>
+
+    <rect x="918" y="618" width="216" height="140" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="1026" y="654" text-anchor="middle" font-size="22">🚨</text>
+    <text x="1026" y="684" text-anchor="middle" font-size="13" font-weight="700" fill="#991B1B">Proactive Alerting</text>
+    <text x="1026" y="710" text-anchor="middle" font-size="12" fill="#B91C1C">Immediate visibility into</text>
+    <text x="1026" y="730" text-anchor="middle" font-size="12" fill="#B91C1C">threshold breaches</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="1136" y1="152" x2="1152" y2="152" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- STAGE 5: MANAGE & CONFIGURE -->
+  <g>
+    <rect x="1156" y="120" width="216" height="64" rx="8" fill="#1B4332"/>
+    <text x="1264" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">5. Manage &amp; Tune</text>
+    <text x="1264" y="168" text-anchor="middle" font-size="12" fill="#D1FAE5">Servers &amp; Thresholds</text>
+
+    <rect x="1156" y="200" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="1172" y="230" font-size="13" font-weight="600" fill="#0F172A">• Click "+ Add Server"</text>
+    <text x="1172" y="256" font-size="13" fill="#334155">• Remove unused nodes</text>
+    <text x="1172" y="282" font-size="13" fill="#334155">• Edit Warn/Crit limits</text>
+    <text x="1172" y="308" font-size="13" fill="#334155">• Run Health Check / Logout</text>
+
+    <rect x="1156" y="336" width="216" height="120" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="1172" y="366" font-size="13" fill="#334155">• Add Server Modal</text>
+    <text x="1172" y="392" font-size="13" fill="#334155">• Table Remove Button</text>
+    <text x="1172" y="418" font-size="13" fill="#334155">• Settings Tab Inputs</text>
+    <text x="1172" y="444" font-size="13" fill="#334155">• Health Check &amp; Sign Out</text>
+
+    <rect x="1156" y="472" width="216" height="130" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="1172" y="502" font-size="13" fill="#1E3A8A">• Saves cp_servers &amp;</text>
+    <text x="1172" y="522" font-size="13" fill="#1E3A8A">  cp_thresholds to</text>
+    <text x="1172" y="542" font-size="13" fill="#1E3A8A">  localStorage</text>
+    <text x="1172" y="568" font-size="13" fill="#1E3A8A">• Updates UI immediately</text>
+
+    <rect x="1156" y="618" width="216" height="140" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="1264" y="654" text-anchor="middle" font-size="22">⚙️</text>
+    <text x="1264" y="684" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">Persistent Control</text>
+    <text x="1264" y="710" text-anchor="middle" font-size="12" fill="#15803D">Custom fleet &amp; rules</text>
+    <text x="1264" y="730" text-anchor="middle" font-size="12" fill="#15803D">preserved across reloads</text>
+  </g>
+</svg>
